@@ -1,0 +1,28 @@
+name: cast
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+requires_hermes: ">=1.0.0"
+requires_plugins:
+  - id: studio-reel
+    version_range: ">=0.2.0"
+description: "Hermes-integrated character, prop, settings, and ComfyUI generation workspace."
+author: "Hermes Cast contributors"
+license: MIT
+platforms:
+  - linux
+tags:
+  - cast
+  - characters
+  - comfyui
+  - desktop
+provides_tools:
+  - cast_list
+  - cast_get_actor
+  - cast_add_actor
+  - cast_update_actor
+  - cast_add_ref
+  - cast_add_prop
+  - cast_set_setting
+  - cast_generate
+  - cast_jobs
